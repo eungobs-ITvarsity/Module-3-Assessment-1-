@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Book</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                Recipe Book
+            </div>
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search recipes..." id="searchInput">
+            </div>
+        </div>
+    </header>
+
+    <nav class="nav">
+        <div class="nav-content">
+            <div class="nav-tabs">
+                <button class="nav-tab active" data-category="all">All Recipes</button>
+                <button class="nav-tab" data-category="breakfast">Breakfast</button>
+                <button class="nav-tab" data-category="pasta">Pasta</button>
+                <button class="nav-tab" data-category="chicken">Chicken</button>
+                <button class="nav-tab" data-category="healthy">Healthy</button>
+                <button class="nav-tab" data-category="desserts">Desserts</button>
+                <button class="nav-tab" data-category="drinks">Drinks</button>
+                <button class="nav-tab" data-category="other">Other Meals</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="recipe-grid" id="recipeGrid">
+            
+        </div>
+    </div>
+    <div class="modal" id="recipeModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <img class="modal-image" id="modalImage" src="" alt="">
+                <button class="close-btn" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <h1 class="modal-title" id="modalTitle"></h1>
+                <div class="modal-meta" id="modalMeta">
+                    <span><i class="fas fa-clock"></i> <span id="modalTime"></span></span>
+                    <span><i class="fas fa-users"></i> <span id="modalServings"></span></span>
+                    <span><i class="fas fa-signal"></i> <span id="modalDifficulty"></span></span>
+                </div>
+                
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-list-ul"></i>
+                        Ingredients
+                    </h2>
+                    <ul class="ingredients-list" id="modalIngredients">
+                        
+                    </ul>
+                </div>
+
+                <div class="section">
+                    <h2 class="section-title">
+                        <i class="fas fa-clipboard-list"></i>
+                        Instructions
+                    </h2>
+                    <ol class="instructions-list" id="modalInstructions">
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
